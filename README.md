@@ -1,1 +1,1 @@
-# -ACMMM-2025-Mitigating-the-Evolving-Semantic-Entanglement-in-Continual-Learning-of-VLMs
+# Mitigating the Evolving Semantic Entanglement in Continual Learning of Vision-Language Models
